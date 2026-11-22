@@ -1,0 +1,6 @@
+course,assessment,deadline,status
+Data Structures,Assignment 1,2026-12-01,Pending
+Operating Systems,Internal Test 1,2026-12-05,Pending
+Digital Logic,Assignment 1,2026-12-08,Pending
+Mathematics,Internal Test 1,2026-12-10,Pending
+Python Programming,Lab Record,2026-12-12,Pending

@@ -1,0 +1,8 @@
+task,category,status
+Complete course registration,Academic,Completed
+Download syllabus,Academic,Pending
+Create study timetable,Planning,Pending
+Complete assignments,Academic,Pending
+Prepare for internal exams,Exam,Pending
+Track semester progress,Planning,Pending
+Review weak subjects,Study,Pending

@@ -1,0 +1,21 @@
+semester,course_code,course_name,credits
+Semester 1,MA101,Engineering Mathematics I,4
+Semester 1,PH101,Engineering Physics,4
+Semester 1,CS101,Programming in C,3
+Semester 1,EC101,Basic Electronics,3
+Semester 1,ME101,Engineering Mechanics,3
+Semester 2,MA102,Engineering Mathematics II,4
+Semester 2,CS102,Python Programming,3
+Semester 2,EE102,Basic Electrical Engineering,3
+Semester 2,CH102,Engineering Chemistry,3
+Semester 2,CE102,Engineering Graphics,3
+Semester 3,CS201,Data Structures,4
+Semester 3,CS202,Digital Logic Design,4
+Semester 3,CS203,Discrete Mathematics,4
+Semester 3,CS204,Computer Organization,3
+Semester 3,CS205,Operating Systems,3
+Semester 4,CS301,Design and Analysis of Algorithms,4
+Semester 4,CS302,Database Management Systems,4
+Semester 4,CS303,Computer Networks,4
+Semester 4,CS304,Theory of Computation,3
+Semester 4,CS305,Software Engineering,3

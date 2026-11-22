@@ -1,0 +1,9 @@
+semester,status
+Semester 1,Completed
+Semester 2,Completed
+Semester 3,Completed
+Semester 4,Current
+Semester 5,Upcoming
+Semester 6,Upcoming
+Semester 7,Upcoming
+Semester 8,Upcoming
