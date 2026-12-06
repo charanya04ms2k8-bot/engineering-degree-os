@@ -1,0 +1,5 @@
+semester,course_code,assessment_type,score,max_marks,grade
+1,MA101,End Semester,82,100,A
+1,PH101,End Semester,76,100,B+
+2,MA102,End Semester,79,100,B+
+2,CS102,End Semester,90,100,A+
