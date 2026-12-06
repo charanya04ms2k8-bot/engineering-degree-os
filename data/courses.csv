@@ -1,21 +1,21 @@
-semester,course_code,course_name,credits
-Semester 1,MA101,Engineering Mathematics I,4
-Semester 1,PH101,Engineering Physics,4
-Semester 1,CS101,Programming in C,3
-Semester 1,EC101,Basic Electronics,3
-Semester 1,ME101,Engineering Mechanics,3
-Semester 2,MA102,Engineering Mathematics II,4
-Semester 2,CS102,Python Programming,3
-Semester 2,EE102,Basic Electrical Engineering,3
-Semester 2,CH102,Engineering Chemistry,3
-Semester 2,CE102,Engineering Graphics,3
-Semester 3,CS201,Data Structures,4
-Semester 3,CS202,Digital Logic Design,4
-Semester 3,CS203,Discrete Mathematics,4
-Semester 3,CS204,Computer Organization,3
-Semester 3,CS205,Operating Systems,3
-Semester 4,CS301,Design and Analysis of Algorithms,4
-Semester 4,CS302,Database Management Systems,4
-Semester 4,CS303,Computer Networks,4
-Semester 4,CS304,Theory of Computation,3
-Semester 4,CS305,Software Engineering,3
+semester,course_code,course_name,credits,syllabus,status
+Semester 1,MA101,Engineering Mathematics I,4,Matrices; calculus; differential equations,Completed
+Semester 1,PH101,Engineering Physics,4,Waves; optics; semiconductors,Completed
+Semester 1,CS101,Programming in C,3,Variables; loops; functions; pointers,Completed
+Semester 1,EC101,Basic Electronics,3,Diodes; transistors; amplifiers,Completed
+Semester 1,ME101,Engineering Mechanics,3,Statics; friction; kinematics,Completed
+Semester 2,MA102,Engineering Mathematics II,4,Vector calculus; Laplace transforms; series,Completed
+Semester 2,CS102,Python Programming,3,Syntax; data types; functions; file handling,Completed
+Semester 2,EE102,Basic Electrical Engineering,3,DC circuits; AC circuits; transformers,Completed
+Semester 2,CH102,Engineering Chemistry,3,Water treatment; polymers; corrosion,Completed
+Semester 2,CE102,Engineering Graphics,3,Projections; sections; CAD basics,Completed
+Semester 3,CS201,Data Structures,4,Stacks; queues; trees; graphs,Completed
+Semester 3,CS202,Digital Logic Design,4,Boolean algebra; combinational circuits; flip-flops,Completed
+Semester 3,CS203,Discrete Mathematics,4,Logic; sets; relations; graph theory,Completed
+Semester 3,CS204,Computer Organization,3,ALU; pipelining; cache memory,Completed
+Semester 3,CS205,Operating Systems,3,Processes; scheduling; memory; file systems,Completed
+Semester 4,CS301,Design and Analysis of Algorithms,4,Complexity; greedy; dynamic programming; NP-completeness,In Progress
+Semester 4,CS302,Database Management Systems,4,ER model; SQL; normalization; transactions,In Progress
+Semester 4,CS303,Computer Networks,4,OSI model; TCP/IP; routing; application layer,Not Started
+Semester 4,CS304,Theory of Computation,3,Automata; regular languages; Turing machines,Not Started
+Semester 4,CS305,Software Engineering,3,SDLC; requirements; testing; agile,Not Started
