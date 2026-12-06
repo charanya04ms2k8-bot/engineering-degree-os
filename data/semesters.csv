@@ -1,9 +1,9 @@
-semester,status
-Semester 1,Completed
-Semester 2,Completed
-Semester 3,Completed
-Semester 4,Current
-Semester 5,Upcoming
-Semester 6,Upcoming
-Semester 7,Upcoming
-Semester 8,Upcoming
+semester,status,total_credits,completed_credits
+Semester 1,Completed,22,22
+Semester 2,Completed,23,23
+Semester 3,Completed,24,24
+Semester 4,Current,24,12
+Semester 5,Upcoming,24,0
+Semester 6,Upcoming,22,0
+Semester 7,Upcoming,20,0
+Semester 8,Upcoming,16,0
